@@ -49,7 +49,7 @@ Welcome to my GitHub profile! I am an **Electronics and Computer Engineering** s
 
 ---
 -->
-
+<!--
 ### ⚡ Trivia & Lifestyle
 
 - ⚡ **Teaching Assistant @ UFRJ:** Helping students master Electric Circuits by connecting theoretical analysis, LTSpice simulation, and practical workbench validation.
@@ -59,5 +59,5 @@ Welcome to my GitHub profile! I am an **Electronics and Computer Engineering** s
 - 🇭🇺 **Tricolor Supporter:** Proud Fluminense FC fan!
 
 ---
-
+-->
 📬 **Contact:** Feel free to connect with me for projects in hardware engineering, electric circuits, embedded systems, or academic/open-source collaborations!
