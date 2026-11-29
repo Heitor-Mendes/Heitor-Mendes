@@ -39,7 +39,7 @@ Welcome to my GitHub profile! I am an **Electronics and Computer Engineering** s
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
-
+<!--
 ### 📊 GitHub Stats
 
 <p align="center">
@@ -48,6 +48,7 @@ Welcome to my GitHub profile! I am an **Electronics and Computer Engineering** s
 </p>
 
 ---
+-->
 
 ### ⚡ Trivia & Lifestyle
 
